@@ -1,0 +1,213 @@
+// Employee Profile
+
+let name = "KARAN";
+let employeeId = "IQ0059";
+let department = "Frontend";
+let salary = 25000;
+let isPermanent = true;
+
+console.log("Name :", name);
+console.log("Employee ID :", employeeId);
+console.log("Department :", department);
+console.log("Salary :", salary);
+console.log("Permanent :", isPermanent);
+
+// Student Object
+let student = {
+    name: "karan",
+    age: 23,
+    course: "Frontend",
+    college: "Rathinam  College",
+    passed: true
+};
+console.log("Student Name :", student.name);
+console.log("Course :", student.course);
+console.log("Passed Status :", student.passed);
+
+// Shopping Cart
+
+let products = ["Milk", "Rice", "Oil", "Sugar", "Soap"];
+console.log("First Product :", products[0]);
+console.log("Third Product :", products[2]);
+console.log("Last Product :", products[products.length - 1]);
+console.log("Total Products :", products.length);
+
+
+// Company Employee Database
+
+let employee = {
+    name: "mithun",
+    designation: "Frontend Developer",
+    salarye: 20000,
+    skills: ["HTML", "CSS", "JavaScript"]
+};
+console.log("Employee Name :", employee.name);
+console.log("Designation :", employee.designation);
+console.log("Second Skill :", employee.skills[1]);
+
+// Salary Calculation
+
+let basicSalary = 25000;
+let bonus = 5000;
+let tSalary = basicSalary + bonus;
+console.log("Basic Salary :", basicSalary);
+console.log("Bonus :", bonus);
+console.log("Total Salary :", tSalary);
+
+// GST Calculator
+
+let productPrice = 4500;
+let gst = 18;
+let gstAmount = (productPrice * gst) / 100;
+let finalAmount = productPrice + gstAmount;
+console.log("Product Price :", productPrice);
+console.log("GST Percentage :", gst + "%");
+console.log("GST Amount :", gstAmount);
+console.log("Final Amount :", finalAmount);
+
+// Even or Odd
+
+let number = 25;
+let re = (number % 2 === 0) ? "Even Number" : "Odd Number";
+console.log(re);
+
+// Login System
+
+let username = "admin";
+let password = 12345;
+
+if (username === "admin" && password === 12345) {
+    console.log("Login Success");
+} else {
+    console.log("Invalid Credentials");
+}
+
+// Voting Eligibility
+
+let age = 22;
+let result = (age >= 18) ? "Eligible for Vote" : "Not Eligible";
+console.log(result);
+
+// EMI Eligibility
+
+let sa = 40000;
+let experience = 3;
+if (sa > 30000 && experience >= 2) {
+    console.log("Eligible");
+} else {
+    console.log("Not Eligible");
+}
+
+// Product Discount
+
+let price = 5000;
+let discount = 10;
+let discountAmount = (price * discount) / 100;
+let finalPrice = price - discountAmount;
+console.log("Price :", price);
+console.log("Discount :", discount + "%");
+console.log("Discount Amount :", discountAmount);
+console.log("Final Price :", finalPrice);
+
+// User Registration
+
+let n = "abhi";
+let email = "abhi@gmail.com";
+let phone = "8096915138";
+let city = "Hyderabad";
+console.log("----- User Details -----");
+console.log("Name :", n);
+console.log("Email :", email);
+console.log("Phone :", phone);
+console.log("City :", city);
+
+// Social Media Profile
+
+let profile = {
+    username: "karan07",
+    followers: 5000,
+    following: 350,
+    posts: 120,
+    verified: true
+};
+console.log("Username :", profile.username);
+console.log("Followers :", profile.followers);
+console.log("Verified Status :", profile.verified);
+
+// Restaurant Menu
+
+let menu = ["Idli", "Dosa", "Poori", "Meals", "Parotta"];
+
+console.log("Second Item :", menu[1]);
+console.log("Fourth Item :", menu[3]);
+console.log("Last Item :", menu[menu.length - 1]);
+
+// Banking System
+
+let accountBalance = 25000;
+let withdraw = 8000;
+let remainingBalance = accountBalance - withdraw;
+
+console.log("Account Balance :", accountBalance);
+console.log("Withdraw Amount :", withdraw);
+console.log("Remaining Balance :", remainingBalance);
+
+// Mobile Store
+
+let mobilePrice = 25000;
+let exchange = 5000;
+let coupon = 2000;
+let finalA = mobilePrice - exchange - coupon;
+
+console.log("Mobile Price :", mobilePrice);
+console.log("Exchange Value :", exchange);
+console.log("Coupon Discount :", coupon);
+console.log("Final Amount :", finalA);
+
+// Employee Promotion
+
+let exp = 5;
+let performance = true;
+
+if (exp >= 5 && performance === true) {
+    console.log("Promotion Approved");
+} else {
+    console.log("Promotion Pending");
+}
+
+// Movie Ticket
+
+let ticketPrice = 180;
+let people = 5;
+let totalAmount = ticketPrice * people;
+
+console.log("Ticket Price :", ticketPrice);
+console.log("People :", people);
+console.log("Total Amount :", totalAmount);
+
+
+// Weather App
+
+let temperature = 38;
+let resu = (temperature >= 35) ? "Hot Day" : "Normal Weather";
+console.log("Temperature :", temperature);
+console.log(resu);
+
+// Rithu HR Management
+
+let employe = {
+    empCode: "EMP1001",
+    name: "Sarathi",
+    department: "Frontend",
+    designation: "Associate Software Engineer",
+    salary: 28000,
+    skills: ["HTML", "CSS", "JavaScript", "React"],
+    permanent: true
+};
+
+console.log("Employee Code :", employe.empCode);
+console.log("Employee Name :", employe.name);
+console.log("Department :", employe.department);
+console.log("Salary :", employe.salary);
+console.log("Last Skill :", employe.skills[employe.skills.length - 1]);
+console.log("Permanent Status :", employe.permanent);
