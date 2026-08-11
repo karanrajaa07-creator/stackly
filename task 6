@@ -1,0 +1,47 @@
+// Employee Attendance System
+
+let employeeName = "Saran";
+
+// Current Date
+let today = new Date();
+
+console.log("Employee Name :", employeeName);
+console.log("Current Date :", today.getDate() + "/" + (today.getMonth() + 1) + "/" + today.getFullYear());
+
+// Day
+let days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+console.log("Day :", days[today.getDay()]);
+
+// Login Time (Fixed)
+let login = new Date();
+
+login.setHours(9);
+login.setMinutes(30);
+login.setSeconds(0);
+
+console.log(
+    "Login Time :",
+    login.getHours() + ":" +
+    login.getMinutes() + ":" +
+    login.getSeconds()
+);
+
+// Logout Time (Fixed)
+let logout = new Date();
+
+logout.setHours(18);
+logout.setMinutes(30);
+logout.setSeconds(0);
+
+console.log(
+    "Logout Time :",
+    logout.getHours() + ":" +
+    logout.getMinutes() + ":" +
+    logout.getSeconds()
+);
+
+// Working Hours
+let workingHours = logout.getHours() - login.getHours();
+
+console.log("Working Hours :", workingHours);
